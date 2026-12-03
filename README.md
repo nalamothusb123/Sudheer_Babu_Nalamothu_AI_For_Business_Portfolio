@@ -24,25 +24,25 @@ During this course, I used Google Gemini in Google Colab as an AI assistance too
 
 ## Projects Completed in This Course
 
-**Project 1 – Chapter 1: Machine Learning Review**\<br>
+**Project 1 – Chapter 1: Machine Learning Review**<br>
 Introduction to machine learning concepts, algorithms, and their practical applications.
 
-**Project 2 – Chapter 3: Classification**\<br>
+**Project 2 – Chapter 3: Classification**<br>
 Explored classification techniques to predict categories using labeled datasets.
 
-**Project 3 – Chapter 5: Support Vector Machines**\<br>
+**Project 3 – Chapter 5: Support Vector Machines**<br>
 Implemented Support Vector Machines and explored how they classify data using decision boundaries.
 
-**Project 4 – Chapter 6: Decision Trees**\<br>
+**Project 4 – Chapter 6: Decision Trees**<br>
 Learned how Decision Tree algorithms work and how they can be used for classification and prediction.
 
-**Project 5 – Chapter 8: Dimensionality Reduction**\<br>
+**Project 5 – Chapter 8: Dimensionality Reduction**<br>
 Explored dimensionality reduction techniques to simplify datasets while preserving important information.
 
-**Project 6 – Chapter 10: Artificial Neural Networks**\<br>
+**Project 6 – Chapter 10: Artificial Neural Networks**<br>
 Learned the fundamentals of neural networks and implemented models to understand how they learn from data.
 
-**Project 7 – Chapter 16: Natural Language Processing**\<br>
+**Project 7 – Chapter 16: Natural Language Processing**<br>
 Worked with text data and explored NLP techniques such as tokenization, text preprocessing, Bag-of-Words, TF-IDF, and text classification.
 
 ## Technologies and Tools Used
